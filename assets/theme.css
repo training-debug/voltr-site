@@ -197,3 +197,13 @@ nav.top .navcta,nav.top.onvideo .navcta,nav.top.fixed .navcta{background:var(--c
 .gal .main{background:#151515}
 .gal .main img{object-fit:contain;object-position:center}
 .sample{background:#151515}
+
+/* 2026-12 homepage rework: call-out, Full Accountability line */
+.callout{border-top:1px solid var(--line)}
+.callout .row{display:grid;grid-template-columns:48px 1fr;padding:20px 0;border-bottom:1px solid var(--line);font-size:clamp(17px,1.5vw,21px);line-height:1.45;max-width:860px}
+.callout .row span{font-family:var(--mono);font-size:12px;color:var(--mute);padding-top:5px}
+.callout-end{margin-top:36px;font-size:clamp(18px,1.6vw,22px);max-width:760px}
+.callout-end em{font-style:normal;color:var(--mute)}
+.fa-line{margin-top:36px;color:var(--dim, #ACACAC);font-size:15px;max-width:640px}
+.fa-line b{font-weight:500;color:var(--text, #fff)}
+@media(max-width:700px){.callout .row{grid-template-columns:36px 1fr;font-size:16px;padding:14px 0}}
