@@ -52,10 +52,14 @@ nav .right{display:flex;align-items:center;gap:26px}
 .num{display:block;font:300 44px/1 var(--sans);color:var(--head);margin-bottom:22px}
 /* hero */
 .hero{position:relative;min-height:calc(100vh - 74px);display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero .pic{position:absolute;top:0;bottom:0;left:30%;width:48%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 32%,#000 78%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 32%,#000 78%,transparent 100%)}
-.hero .pic img{filter:brightness(.78) contrast(1.05)}
+.hero .pic{position:absolute;top:0;bottom:0;left:0;width:60%;-webkit-mask-image:linear-gradient(90deg,#000 70%,transparent 100%);mask-image:linear-gradient(90deg,#000 70%,transparent 100%)}
+.hero picture{display:block;position:absolute;inset:0}
+.hero .pic img{filter:brightness(.9) contrast(1.04)}
 .hero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,12,11,.85),transparent 45%)}
-.hin{position:relative;z-index:1;width:100%;max-width:1440px;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:48px;align-items:end;padding-top:120px;padding-bottom:72px}
+.hin{position:relative;z-index:1;width:100%;max-width:1440px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);grid-template-areas:". t" ". c";column-gap:48px;row-gap:28px;align-items:end;padding-top:72px;padding-bottom:56px}
+.hin .txt{grid-area:t}.hin .fcard{grid-area:c}
+.hero h1{font-size:clamp(40px,4.4vw,62px)}
+.hero .fq{display:none}
 .lead{font-family:var(--sans);font-weight:400;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--head);margin:26px 0 0;max-width:46ch;line-height:1.7}
 .trust{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:36px;font:400 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 .fcard{--head:#0D0C0B;--ink:#3A3632;--mute:#7A746B;--line:#D6D1C9;background:#F6F4F1;color:var(--ink);padding:36px 32px 28px}
@@ -185,7 +189,8 @@ body.done #thanks{display:block}
  .wrap{padding:0 20px}
  .hero{display:block;min-height:0}
  .hero .pic{position:relative;left:0;width:100%;aspect-ratio:4/4.6;-webkit-mask-image:none;mask-image:none}
- .hin{grid-template-columns:minmax(0,1fr);gap:40px;padding-top:0;padding-bottom:48px;margin-top:-150px}
+ .hin{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "c";gap:40px;padding-top:0;padding-bottom:48px;margin-top:-150px}
+ .hero .fq{display:block}
  .two,.band,.wk,.intro,.fcols{grid-template-columns:minmax(0,1fr);gap:44px}
  .stats,.revs,.steps{grid-template-columns:minmax(0,1fr)}
  .stat,.stat+.stat,.steps>div,.steps>div+div{padding:28px 0;border-right:0;border-bottom:1px solid var(--line)}
@@ -213,7 +218,7 @@ body.done #thanks{display:block}
 
 <div id="page">
 <header class="hero" id="get">
- <div class="pic"><img src="/hotel-workout/img/hero.jpg" alt="Lukas in the gym" style="object-position:50% 12%" data-alt="a1"></div>
+ <div class="pic"><picture><source media="(min-width:901px)" srcset="/hotel-workout/img/hero-wide.jpg"><img src="/hotel-workout/img/hero.jpg" alt="Lukas Plassnig in the gym" style="object-position:50% 20%" data-alt="a1"></picture></div>
  <div class="wrap hin">
   <div class="txt">
   <span class="eye" data-k="eye">Free · The 20-minute hotel workout</span>
