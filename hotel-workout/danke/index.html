@@ -5,99 +5,189 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The 20-Minute Hotel Workout · VOLTR</title>
 <meta name="robots" content="noindex"><meta name="description" content="A fixed 20-minute hotel gym session from coach Lukas Plassnig. Free by email.">
+<meta property="og:title" content="The 20-Minute Hotel Workout">
+<meta property="og:description" content="A fixed hotel gym session from coach Lukas Plassnig. Free by email.">
+<meta property="og:image" content="https://voltr.at/hotel-workout/img/hero.jpg">
+<meta property="og:url" content="https://voltr.at/hotel-workout/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url(/assets/fonts/inter-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url(/assets/fonts/inter-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url(/assets/fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-weight:300;font-display:swap;src:url(/assets/fonts/outfit-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-weight:400;font-display:swap;src:url(/assets/fonts/outfit-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-weight:500;font-display:swap;src:url(/assets/fonts/outfit-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant';font-weight:500;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant';font-weight:400;font-style:italic;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-400-italic.woff2) format('woff2')}
 @font-face{font-family:'Montserrat';font-weight:600;font-display:swap;src:url(/assets/fonts/montserrat-latin-600-normal.woff2) format('woff2')}
 </style>
 <style>
-:root{color-scheme:dark;--bg:#121212;--panel:#1A1A1A;--line:#2A2A2A;--head:#F2EFEA;--ink:#BDBAB4;--mute:#7A7772;--sand:#C2A27C}
+:root{color-scheme:dark;--bg:#0D0C0B;--panel:#161513;--line:#2A2825;--head:#F2F0EB;--ink:#C2BBB1;--mute:#8A847B;--sand:#C2A27C;--sans:Outfit,'Helvetica Neue',Arial,sans-serif;--serif:Cormorant,'Cormorant Garamond',Georgia,serif}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,Helvetica,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{color:var(--head);font-weight:600;margin:0;letter-spacing:-.02em}
-h1{font-size:clamp(36px,5.4vw,58px);line-height:1.04}
-h2{font-size:clamp(28px,3.6vw,40px);line-height:1.08}
-h3{font-size:19px;line-height:1.3;letter-spacing:-.01em}
-p{margin:0 0 16px;max-width:62ch}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 20px/1.5 var(--serif);overflow-x:clip}
+.lt{--bg:#EDEAE5;--panel:#F6F4F1;--line:#D6D1C9;--head:#0D0C0B;--ink:#3A3632;--mute:#7A746B;background:var(--bg);color:var(--ink)}
+.lt2{--bg:#F4F3F0}
+h1,h2,h3{color:var(--head);font-family:var(--sans);font-weight:300;text-transform:uppercase;margin:0;letter-spacing:.01em}
+h1{font-size:clamp(42px,5.4vw,70px);line-height:1.02}
+h2{font-size:clamp(34px,4.4vw,58px);line-height:1.04}
+h3{font-family:var(--sans);font-weight:500;font-size:13px;letter-spacing:.18em;line-height:1.5}
+p{margin:0 0 16px;max-width:60ch}
 a{color:var(--head)}
 img{display:block;width:100%;height:100%;object-fit:cover}
-.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
-.note{background:#1E1B17;color:var(--sand);font-size:13px;text-align:center;padding:8px 16px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;max-width:1240px;margin:0 auto}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.note{background:#1E1B17;color:var(--sand);font:13px var(--sans);text-align:center;padding:8px 16px;position:relative;z-index:30}
+nav{position:sticky;top:0;z-index:20;background:rgba(13,12,11,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+nav .in{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:16px 32px;max-width:1440px;margin:0 auto}
+nav .links{display:flex;gap:36px}
+nav .links a,.lang{font:500 12px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--head);text-decoration:none;opacity:.85}
+nav .links a:hover,.lang:hover{opacity:1}
+nav .right{display:flex;align-items:center;gap:26px}
 .mark{font:600 14px Montserrat,Helvetica,sans-serif;letter-spacing:6px;color:var(--head);text-decoration:none}
-.lang{background:none;border:0;color:var(--mute);font:14px Inter,sans-serif;cursor:pointer;padding:10px 0;min-height:44px}
-.lang:hover,.lang:focus-visible{color:var(--head)}
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding:24px 24px 88px;max-width:1240px;margin:0 auto}
-.hero .pic{aspect-ratio:4/5;max-height:78vh;justify-self:end;width:100%}
-.lead{font-size:19px;color:var(--ink);margin:22px 0 30px}
+.lang{background:none;border:0;cursor:pointer;padding:10px 0;min-height:44px}
+.navcta,.btn2{display:inline-flex;align-items:center;gap:10px;min-height:42px;padding:0 20px;border:1px solid rgba(242,240,235,.45);color:var(--head);text-decoration:none;font:500 12px var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.navcta:hover,.btn2:hover,.btn2:focus-visible{background:var(--head);color:var(--bg)}
+.eye{display:block;font:400 12.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:22px}
+.num{display:block;font:300 44px/1 var(--sans);color:var(--head);margin-bottom:22px}
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 74px);display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .pic{position:absolute;top:0;bottom:0;left:30%;width:48%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 32%,#000 78%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 32%,#000 78%,transparent 100%)}
+.hero .pic img{filter:brightness(.78) contrast(1.05)}
+.hero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,12,11,.85),transparent 45%)}
+.hin{position:relative;z-index:1;width:100%;max-width:1440px;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:48px;align-items:end;padding-top:120px;padding-bottom:72px}
+.lead{font-family:var(--sans);font-weight:400;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--head);margin:26px 0 0;max-width:46ch;line-height:1.7}
+.trust{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:36px;font:400 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.fcard{--head:#0D0C0B;--ink:#3A3632;--mute:#7A746B;--line:#D6D1C9;background:#F6F4F1;color:var(--ink);padding:36px 32px 28px}
+.fcard h3{font-size:30px;font-weight:300;letter-spacing:.01em;line-height:1.08;margin-bottom:14px}
+.fcard p{font-size:18px}
 form{display:flex;gap:10px;flex-wrap:wrap;max-width:520px}
-input[type=email]{flex:1 1 240px;background:var(--panel);border:1px solid var(--line);color:var(--head);font:16px Inter,sans-serif;padding:0 16px;height:54px}
-input[type=email]:focus{outline:none;border-color:var(--sand)}
-button.go{height:54px;padding:0 24px;background:var(--head);color:#121212;border:0;font:600 15px Inter,sans-serif;cursor:pointer}
-button.go:hover,button.go:focus-visible{background:var(--sand);outline:none}
-.small{font-size:13px;color:var(--mute);margin-top:12px}
-section{padding:96px 0;border-top:1px solid var(--line)}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
-.blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);margin-top:40px;border:1px solid var(--line)}
-.blocks div{background:var(--bg);padding:28px}
-.min{font-size:44px;color:var(--head);font-weight:600;letter-spacing:-.03em;line-height:1}
-.min small{font-size:16px;color:var(--mute);font-weight:400;margin-left:4px;letter-spacing:0}
-.blocks p{margin:12px 0 0;font-size:15px}
-.extras{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:28px;font-size:15px}
-.extras span::before{content:"";display:inline-block;width:6px;height:6px;background:var(--sand);margin-right:10px;vertical-align:middle}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin:48px 0 16px}
-.stat b{display:block;font-size:clamp(44px,5vw,64px);font-weight:600;color:var(--head);letter-spacing:-.03em;line-height:1}
-.stat p{margin:14px 0 0;font-size:15px}
-.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:48px}
-.shot{aspect-ratio:4/3;border:1px dashed #4A4640;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--mute);font-size:14px;background:var(--panel)}
+input[type=email]{flex:1 1 100%;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--head);font:400 16px var(--sans);padding:0 2px;height:52px;border-radius:0}
+input[type=email]::placeholder{color:var(--mute)}
+input[type=email]:focus{outline:none;border-color:var(--head)}
+button.go{flex:1 1 100%;height:54px;padding:0 24px;background:var(--head);color:var(--bg);border:0;font:500 12px var(--sans);letter-spacing:.22em;text-transform:uppercase;cursor:pointer;margin-top:10px}
+.fcard button.go{color:#F6F4F1}
+button.go:hover,button.go:focus-visible{background:var(--sand);color:#0D0C0B;outline:none}
+.small{font:400 12.5px/1.6 var(--sans);color:var(--mute);margin-top:14px}
+section{padding:120px 0;border-top:1px solid var(--line)}
+.lt{border-top:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:end}
+.intro p{font-size:22px;margin:0}
+/* workout */
+.wk{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:72px;align-items:center}
+.blocks{margin-top:48px;border-top:1px solid var(--line)}
+.blocks>div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:24px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--line)}
+.min{font:300 44px/1 var(--sans);color:var(--head)}
+.min small{font-size:14px;color:var(--mute);margin-left:4px;letter-spacing:.1em;text-transform:uppercase}
+.blocks p{margin:0;font-size:20px}
+.blocks strong{font:500 13px var(--sans);letter-spacing:.18em;text-transform:uppercase;margin-right:8px}
+.extras{display:flex;flex-wrap:wrap;gap:10px 32px;margin-top:28px;font:400 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.phone{width:300px;max-width:100%;justify-self:center;border:1px solid #2E2C29;border-radius:46px;padding:11px;background:#0D0C0B;box-shadow:0 40px 80px rgba(13,12,11,.28)}
+.scr{border-radius:36px;background:#F6F4F1;padding:26px 22px 30px;font:400 13px/1.55 var(--sans);color:#3A3632;min-height:560px}
+.scr .bar{display:flex;justify-content:space-between;font-size:11px;color:#7A746B;margin-bottom:22px}
+.scr .tt{color:#0D0C0B;font-size:22px;font-weight:300;text-transform:uppercase;letter-spacing:.02em;margin-bottom:2px}
+.scr .st{font-size:11px;color:#7A746B;margin-bottom:16px}
+.scr h4{margin:16px 0 6px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#0D0C0B;font-weight:500}
+.scr ol{margin:0;padding-left:18px}.scr li{margin:2px 0}
+.scr .ft{margin-top:18px;padding-top:12px;border-top:1px solid #D6D1C9;font-size:12px}
+.pcap{text-align:center;font:400 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin:22px auto 0}
+/* proof */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:56px 0 18px;border-top:1px solid var(--line)}
+.stat{padding:32px 32px 8px 0;border-right:1px solid var(--line)}.stat+.stat{padding-left:32px}.stat:last-child{border-right:0}
+.stat b{display:block;font:300 clamp(48px,5.4vw,76px)/1 var(--sans);color:var(--head)}
+.stat p{margin:16px 0 0;font-size:19px}
+.vid{margin:64px 0 0}.vid video{display:block;width:100%;aspect-ratio:16/9;background:#000}.vid figcaption{font:400 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:14px}
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:56px;border-top:1px solid var(--line)}
+.rev{padding:36px 32px 36px 0;display:flex;flex-direction:column;justify-content:space-between;gap:28px;border-bottom:1px solid var(--line)}
+.rev:nth-child(3n+2),.rev:nth-child(3n){padding-left:32px;border-left:1px solid var(--line)}
+.rev p{margin:0;color:var(--head);font-size:23px;line-height:1.38}
+.rev .big{font:300 48px/1 var(--sans);color:var(--head);margin-bottom:16px}
+.rev .big small{font-size:14px;color:var(--mute);margin-left:4px;letter-spacing:.1em;text-transform:uppercase}
+.rev .who{font:400 11.5px var(--sans);color:var(--mute);letter-spacing:.2em;text-transform:uppercase}
+.rev.case p{font-size:19px;color:var(--ink)}
+/* about */
 .about .pic{aspect-ratio:4/5}
-.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:48px}
-.why h3{margin-bottom:10px}
-.why p{font-size:15px}
-.quote{border-left:2px solid var(--sand);padding:4px 0 4px 20px;margin:48px 0 0;color:var(--head);font-size:24px;font-weight:500;letter-spacing:-.01em;line-height:1.35}
-.band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
-.band .pic{aspect-ratio:16/11}
-footer{border-top:1px solid var(--line);padding:32px 24px 48px;max-width:1240px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mute)}
-footer a{color:var(--mute)}
+.about p{font-size:21px}
+.aq{margin:36px 0 0;color:var(--head);font:italic 400 30px/1.3 var(--serif);max-width:26ch}
+/* approach */
+.why{margin-top:56px;border-top:1px solid var(--line)}
+.why>div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:24px;padding:30px 0;border-bottom:1px solid var(--line)}
+.why .num{font-size:30px;margin:0;color:var(--mute)}
+.why h3{margin-bottom:8px}.why p{margin:0;font-size:20px}
+/* final */
+.band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.band .pic{aspect-ratio:16/12}
+.band p{font-size:21px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:88px 0 0;border-top:1px solid var(--line)}
+.steps>div{padding:36px 32px 8px 0;border-right:1px solid var(--line)}.steps>div+div{padding-left:32px}.steps>div:last-child{border-right:0}
+.steps h3{margin-bottom:10px}.steps p{font-size:19px;margin:0}
+.fcols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;max-width:1240px;margin:0 auto;padding:72px 32px 32px;border-top:1px solid var(--line)}
+.fcols p{font-size:19px}
+.fcols h5{margin:0 0 16px;font:400 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.fcols a{display:block;color:var(--ink);text-decoration:none;margin:6px 0;font:400 13px var(--sans);letter-spacing:.14em;text-transform:uppercase}.fcols a:hover{color:var(--head)}
+footer{border-top:1px solid var(--line);padding:28px 32px 48px;max-width:1240px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font:400 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+footer a{color:var(--head);text-decoration:none}
+/* thank-you */
 #thanks{display:none}
 body.done #page{display:none}
 body.done #thanks{display:block}
-.card{background:var(--panel);border:1px solid var(--line);padding:40px;margin-top:40px}
-.card h3{margin:28px 0 12px;font-size:17px}
+#thanks .lead{text-transform:none;letter-spacing:0;font:500 21px/1.5 var(--serif);color:var(--ink)}
+.card{background:#F6F4F1;color:#3A3632;--head:#0D0C0B;padding:44px;margin-top:40px}
+.card h3{margin:28px 0 12px}
 .card h3:first-child{margin-top:0}
 .card ol{margin:0;padding-left:22px}
 .card li{margin:4px 0}
-.call{margin-top:72px;padding-top:40px;border-top:1px solid var(--line)}
-.btn2{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1px solid var(--sand);color:var(--head);text-decoration:none;font-weight:500;font-size:15px;margin-top:8px}
-.btn2:hover,.btn2:focus-visible{background:var(--sand);color:#121212}
-@media(max-width:860px){
- .hero,.two,.band{grid-template-columns:minmax(0,1fr);gap:36px}
- .hero .pic{order:-1;max-height:none;aspect-ratio:4/4.4}
- .blocks,.stats,.why,.shots{grid-template-columns:minmax(0,1fr)}
- .shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.shot{font-size:11px;padding:8px}
- section{padding:72px 0}
- .card{padding:24px}
+.call{margin-top:80px;padding-top:44px;border-top:1px solid var(--line)}
+.call p{font-size:21px}
+@media(max-width:900px){
+ nav .links{display:none}
+ nav .in{padding:12px 20px}
+ .navcta{padding:0 12px;letter-spacing:.14em}
+ .wrap{padding:0 20px}
+ .hero{display:block;min-height:0}
+ .hero .pic{position:relative;left:0;width:100%;aspect-ratio:4/4.6;-webkit-mask-image:none;mask-image:none}
+ .hin{grid-template-columns:minmax(0,1fr);gap:40px;padding-top:0;padding-bottom:48px;margin-top:-150px}
+ .two,.band,.wk,.intro,.fcols{grid-template-columns:minmax(0,1fr);gap:44px}
+ .stats,.revs,.steps{grid-template-columns:minmax(0,1fr)}
+ .stat,.stat+.stat,.steps>div,.steps>div+div{padding:28px 0;border-right:0;border-bottom:1px solid var(--line)}
+ .rev,.rev:nth-child(3n+2),.rev:nth-child(3n){padding:30px 0;border-left:0}
+ .blocks>div,.why>div{grid-template-columns:72px minmax(0,1fr);gap:16px}
+ .min{font-size:34px}
+ section{padding:84px 0}
+ .card{padding:26px}
+ .fcard{padding:30px 22px 22px}
 }
+@media(max-width:420px){.navcta{display:none}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
 <body class="done" data-lang="de">
-<nav><a class="mark" href="/">VOLTR</a><button class="lang" id="lang" type="button">Deutsch</button></nav>
+<nav><div class="in"><a class="mark" href="/">VOLTR</a><div class="links"><a href="#workout" data-k="n1">The workout</a><a href="#proof" data-k="n2">Results</a><a href="#about" data-k="n3">About</a></div><div class="right"><button class="lang" id="lang" type="button">Deutsch</button><a class="navcta" href="#get" data-k="n4">Get the workout &rarr;</a></div></div></nav>
 
 <div id="page">
-<header class="hero">
- <div>
+<header class="hero" id="get">
+ <div class="pic"><img src="/hotel-workout/img/hero.jpg" alt="Lukas in the gym" style="object-position:50% 12%" data-alt="a1"></div>
+ <div class="wrap hin">
+  <div class="txt">
+  <span class="eye" data-k="eye">Free · The 20-minute hotel workout</span>
   <h1 data-k="h1">Business trips shouldn't cost you your progress.</h1>
-  <p class="lead" data-k="lead">A fixed 20-minute session for the hotel gym. A few dumbbells, a bench, a treadmill. You walk in knowing exactly what to do.</p>
+  <p class="lead" data-k="lead">A fixed 20-minute hotel gym session. You walk in knowing exactly what to do.</p>
+  <div class="trust" data-k="trust"><span>State-certified trainer</span><span>100+ people coached</span><span>Vienna · Miami · New York</span></div>
+  </div>
+  <div class="fcard">
+   <span class="eye" data-k="fc_e">Free by email</span>
+   <h3 data-k="fc_h">Get the workout</h3>
+   <p data-k="fc_p">Saved once, used on every trip. It lands in your inbox in a minute.</p>
   <form class="sub" method="post" action="https://app.kit.com/forms/10338099/subscriptions"><input type="email" name="email_address" required placeholder="Your email" aria-label="Email" data-ph="ph"><button class="go" type="submit" data-k="btn">Send me the workout</button></form>
   <p class="small" data-k="micro">Free. You get the workout right away, then a few short emails from me. Unsubscribe anytime. <a href="/privacy.html">Privacy</a>.</p>
+  </div>
  </div>
- <div class="pic"><img src="/hotel-workout/img/hero.jpg" alt="Lukas in a hotel gym" data-alt="a1"></div>
 </header>
 
-<section><div class="wrap">
+<section id="workout" class="lt"><div class="wrap wk">
+ <div>
+ <span class="eye" data-k="g_e">The workout</span>
  <h2 data-k="g_h">One session. Saved once. Twenty minutes.</h2>
  <p style="margin-top:18px" data-k="g_p">Most people waste the hotel gym by improvising. Fifteen minutes of looking around, a bit of everything, nothing they could repeat next trip. This is a fixed routine you save on your phone and run the same way every time.</p>
  <div class="blocks">
@@ -106,9 +196,22 @@ body.done #thanks{display:block}
   <div><div class="min">4<small>min</small></div><p data-k="b3"><strong style="color:var(--head)">Finish.</strong> Treadmill or bike. 30 seconds hard, 30 easy.</p></div>
  </div>
  <div class="extras"><span data-k="x1">How heavy to go</span><span data-k="x2">What to do when there are no weights</span><span data-k="x3">Works in any hotel gym</span></div>
+ </div>
+ <div>
+  <div class="phone" aria-hidden="true"><div class="scr">
+   <div class="bar"><span>07:12</span><span data-k="m_n">Notes</span></div>
+   <div class="tt" data-k="m_t">Hotel workout</div><div class="st" data-k="m_s">20 min · dumbbells, bench, treadmill</div>
+   <h4 data-k="m_a">Block A · 3 rounds</h4><ol><li data-k="m_a1">Goblet squat × 10</li><li data-k="m_a2">Push-ups × 10</li><li data-k="m_a3">One-arm row × 10 / side</li></ol>
+   <h4 data-k="m_b">Block B · 3 rounds</h4><ol><li data-k="m_b1">Reverse lunge × 8 / side</li><li data-k="m_b2">DB Romanian deadlift × 12</li><li data-k="m_b3">Plank 30 s</li></ol>
+   <h4 data-k="m_c">Finish · 4 min</h4><ol><li data-k="m_c1">30 s hard / 30 s easy</li></ol>
+   <div class="ft" data-k="m_f">Last two reps of each set: hard.</div>
+  </div></div>
+  <p class="pcap" data-k="m_cap">This is what lands in your inbox.</p>
+ </div>
 </div></section>
 
-<section><div class="wrap">
+<section id="proof"><div class="wrap">
+ <span class="eye" data-k="p_e">Results</span>
  <h2 data-k="p_h">This is what November looked like.</h2>
  <p style="margin-top:18px" data-k="p_p">Three clients, numbers straight from their training logs in Relay.</p>
  <div class="stats">
@@ -117,35 +220,61 @@ body.done #thanks{display:block}
   <div class="stat"><b>11/12</b><p data-k="s3">strength sessions done, plus four 8 km runs.</p></div>
  </div>
  <p class="small" data-k="s_src">From client training logs in Relay, November 2026. Shared without names.</p>
+ <figure class="vid"><video autoplay muted loop playsinline preload="metadata" poster="/hotel-workout/img/aymeric-loop.jpg"><source src="/hotel-workout/img/aymeric-loop.mp4" type="video/mp4"></video><figcaption data-k="v_cap">Coaching in person: Aymeric Echterhoff, big-wave surfer. Lisbon.</figcaption></figure>
 </div></section>
 
-<section class="about"><div class="wrap two">
+<section class="lt lt2"><div class="wrap">
+ <span class="eye" data-k="r_e">In writing</span>
+ <h2 data-k="r_h">In their words.</h2>
+ <p style="margin-top:18px" data-k="r_p">Messages clients sent me. Names shortened.</p>
+ <div class="revs">
+  <div class="rev"><p data-k="r1">&ldquo;Had a moment on my break where it really hit me that I'm actually strong. Only now am I noticing how much muscle I have.&rdquo;</p><span class="who" data-k="r1w">Client · 2026</span></div>
+  <div class="rev"><p data-k="r2">&ldquo;For the first time my training has a clear structure. No more guessing. I know what I'm doing and why.&rdquo;</p><span class="who" data-k="r2w">A. · Client since 2024</span></div>
+  <div class="rev"><p data-k="r3">&ldquo;Three times a week, sixty minutes. It fits my life. Before, every plan wanted five or six sessions.&rdquo;</p><span class="who" data-k="r3w">S. · Client since 2025</span></div>
+  <div class="rev"><div><div class="big">90&times;10<small>kg</small></div><p data-k="r4">&ldquo;Just did my fitness test and everything felt easy.&rdquo;</p></div><span class="who" data-k="r4w">Client · fitness test</span></div>
+  <div class="rev"><div><div class="big">12<small data-k="r5u">weeks</small></div><p data-k="r5">&ldquo;Beginning to pay off. I'm happy that some results are starting to show.&rdquo;</p></div><span class="who" data-k="r5w">Client · after 3 months</span></div>
+  <div class="rev case"><div><div class="big">&minus;7<small>kg</small></div><p data-k="r6">Sixteen weeks. Squat and pull unchanged, running better than before. Three sessions and two runs a week.</p></div><a class="who" href="/#case" data-k="r6w">Case study · see it in full</a></div>
+ </div>
+ <p class="small" style="margin-top:16px" data-k="r_src">Real client messages, also published on voltr.at. Translated from German where needed. Case study published with permission.</p>
+</div></section>
+
+<section class="about" id="about"><div class="wrap two">
  <div class="pic"><img src="/hotel-workout/img/about.jpg" alt="Lukas Plassnig" data-alt="a2"></div>
  <div>
+ <span class="eye" data-k="a_e">About</span>
   <h2 data-k="a_h">I'm Lukas.</h2>
-  <p style="margin-top:22px" data-k="a_p1">I've been coaching for about eight years and have coached more than 100 people. State-certified trainer, based in Vienna, coaching online.</p>
-  <p data-k="a_p2">The people I work with don't need more information. They need someone to decide what their training looks like when the week doesn't go to plan. A trip, a late meeting, two bad nights of sleep. That decision is my job.</p>
+  <p style="margin-top:22px" data-k="a_p1">I coach performance. For people who run at the highest level in their work and train like it doesn't matter. Often someone who used to be an athlete and is now far from what he could do at 25.</p>
+  <p data-k="a_p2">That's what brought me to coaching founders and entrepreneurs in Miami, New York and beyond. About eight years, more than 100 people coached. State-certified trainer, based in Vienna, online and in person.</p>
+  <p class="aq" data-k="q">You're not doing too little on the road. You're doing the wrong things. The effort stays. The choices change.</p>
+ </div>
+</div></section>
+
+<section class="lt"><div class="wrap">
+ <span class="eye" data-k="w_e">The approach</span>
+ <h2 data-k="w_h">Why it works with a full calendar.</h2>
+ <div class="why">
+  <div><span class="num">01</span><h3 data-k="w1h">The decision is made before you land.</h3><p data-k="w1p">You don't stand in the gym working out what to do. You open the note and start.</p></div>
+  <div><span class="num">02</span><h3 data-k="w2h">Twenty minutes, every set has a job.</h3><p data-k="w2p">Two blocks and a finisher. No warm-up circus, no filler exercises.</p></div>
+  <div><span class="num">03</span><h3 data-k="w3h">It fits whatever the gym has.</h3><p data-k="w3p">Dumbbells or just bodyweight. The routine stays the same, only the load changes.</p></div>
  </div>
 </div></section>
 
 <section><div class="wrap">
- <h2 data-k="w_h">Why it works with a full calendar.</h2>
- <div class="why">
-  <div><h3 data-k="w1h">The decision is made before you land.</h3><p data-k="w1p">You don't stand in the gym working out what to do. You open the note and start.</p></div>
-  <div><h3 data-k="w2h">Twenty minutes, every set has a job.</h3><p data-k="w2p">Two blocks and a finisher. No warm-up circus, no filler exercises.</p></div>
-  <div><h3 data-k="w3h">It fits whatever the gym has.</h3><p data-k="w3p">Dumbbells or just bodyweight. The routine stays the same, only the load changes.</p></div>
- </div>
- <p class="quote" data-k="q">You're not doing too little on the road. You're doing the wrong things. The effort stays. The choices change.</p>
-</div></section>
-
-<section><div class="wrap band">
+<div class="band">
  <div>
+  <span class="eye" data-k="c_e">Free · by email</span>
   <h2 data-k="c_h">Save it before your next trip.</h2>
   <p style="margin:18px 0 28px" data-k="c_p">Enter your email and the workout is in your inbox in a minute.</p>
   <form class="sub" method="post" action="https://app.kit.com/forms/10338099/subscriptions"><input type="email" name="email_address" required placeholder="Your email" aria-label="Email" data-ph="ph"><button class="go" type="submit" data-k="btn">Send me the workout</button></form>
   <p class="small" data-k="micro">Free. You get the workout right away, then a few short emails from me. Unsubscribe anytime. <a href="/privacy.html">Privacy</a>.</p>
  </div>
- <div class="pic"><img src="/hotel-workout/img/cable.jpg" alt="Lukas training on a cable machine" data-alt="a3"></div>
+ <div class="pic"><img src="/hotel-workout/img/cable.jpg" alt="Lukas on a cable machine" style="object-position:50% 15%" data-alt="a3"></div>
+</div>
+<div class="steps">
+ <div><span class="num">01</span><h3 data-k="h1t">Enter your email</h3><p data-k="h1p">The workout lands in your inbox within a minute.</p></div>
+ <div><span class="num">02</span><h3 data-k="h2t">Save it on your phone</h3><p data-k="h2p">One note. You'll never look for it again.</p></div>
+ <div><span class="num">03</span><h3 data-k="h3t">Open it and start</h3><p data-k="h3p">Next hotel gym, same routine. No thinking on the floor.</p></div>
+</div>
 </div></section>
 </div>
 
@@ -170,13 +299,18 @@ body.done #thanks{display:block}
  
 </div></div>
 
-<footer><span>&copy; 2026 Lukas Plassnig e.U. · Vienna</span><span><a href="/">voltr.at</a> · <a href="/impressum.html" data-k="imp">Legal notice</a> · <a href="/privacy.html" data-k="priv">Privacy</a></span></footer>
+<div class="fcols">
+ <div><a class="mark" href="/" style="display:inline">VOLTR</a><p style="margin-top:16px;font-size:14px;color:var(--mute)" data-k="f_b">1:1 performance coaching by Lukas Plassnig. Vienna, online and in person.</p></div>
+ <div><h5 data-k="f_e">Explore</h5><a href="#workout" data-k="n1">The workout</a><a href="#proof" data-k="n2">Results</a><a href="#about" data-k="n3">About</a><a href="/">voltr.at</a></div>
+ <div><h5 data-k="f_c">Connect</h5><a href="https://www.instagram.com/lukasplassnig/">Instagram</a><a href="/impressum.html" data-k="imp">Legal notice</a><a href="/privacy.html" data-k="priv">Privacy</a></div>
+</div>
+<footer><span>&copy; 2026 Lukas Plassnig e.U. · Vienna</span><a href="#get" style="color:var(--head)" data-k="f_cta">Get the workout &rarr;</a></footer>
 
 <script>
 {
 const DE={
 h1:"Dienstreisen sollten dich nicht deinen Fortschritt kosten.",
-lead:"Ein fixes 20-Minuten-Workout fürs Hotel-Gym. Ein paar Kurzhanteln, eine Bank, ein Laufband. Du gehst rein und weißt genau, was du machst.",
+lead:"Ein fixes 20-Minuten-Workout fürs Hotel-Gym. Du gehst rein und weißt genau, was du machst.",
 btn:"Workout schicken",
 micro:"Kostenlos. Du bekommst das Workout sofort, danach ein paar kurze Mails von mir. Abmelden jederzeit. <a href=\"/privacy.html\">Datenschutz</a>.",
 g_h:"Eine Einheit. Einmal speichern. Zwanzig Minuten.",
@@ -184,6 +318,12 @@ g_p:"Die meisten verschenken das Hotel-Gym, weil sie improvisieren. Eine Viertel
 b1:'<strong style="color:var(--head)">Block A.</strong> Beine, Drücken, Ziehen. Drei Runden.',
 b2:'<strong style="color:var(--head)">Block B.</strong> Hüfte, einbeinig, Rumpf. Drei Runden.',
 b3:'<strong style="color:var(--head)">Finish.</strong> Laufband oder Rad. 30 Sekunden zügig, 30 locker.',
+fc_e:"Kostenlos per E-Mail",fc_h:"Workout holen",fc_p:"Einmal speichern, auf jeder Reise nutzen. In einer Minute in deinem Postfach.",n1:"Das Workout",n2:"Ergebnisse",n3:"Über mich",n4:"Workout holen &rarr;",
+eye:"Kostenlos · Das 20-Minuten-Hotel-Workout",g_e:"Das Workout",p_e:"Ergebnisse",r_e:"Schriftlich",a_e:"Über mich",w_e:"Der Ansatz",c_e:"Kostenlos · per E-Mail",
+m_n:"Notizen",m_t:"Hotel-Workout",m_s:"20 Min · Kurzhanteln, Bank, Laufband",m_a:"Block A · 3 Runden",m_a1:"Goblet Squat × 10",m_a2:"Liegestütz × 10",m_a3:"Rudern einarmig × 10 / Seite",
+m_b:"Block B · 3 Runden",m_b1:"Ausfallschritt rückwärts × 8 / Seite",m_b2:"Rumänisches Kreuzheben × 12",m_b3:"Unterarmstütz 30 s",m_c:"Finish · 4 Min",m_c1:"30 s zügig / 30 s locker",m_f:"Letzte zwei Wiederholungen jedes Satzes: schwer.",m_cap:"Genau das landet in deinem Postfach.",
+h1t:"E-Mail eintragen",h1p:"In einer Minute ist das Workout in deinem Postfach.",h2t:"Am Handy speichern",h2p:"Eine Notiz. Du suchst sie nie wieder.",h3t:"Aufmachen und anfangen",h3p:"Nächstes Hotel-Gym, gleicher Ablauf. Kein Überlegen vor Ort.",
+f_b:"1:1 Performance-Coaching von Lukas Plassnig. Wien, online und vor Ort.",f_e:"Entdecken",f_c:"Kontakt",f_cta:"Workout holen &rarr;",
 x1:"Wie schwer du gehst",x2:"Was du machst, wenn keine Gewichte da sind",x3:"Passt in jedes Hotel-Gym",
 p_h:"So hat der November ausgeschaut.",
 p_p:"Drei Kunden, die Zahlen direkt aus ihren Trainingseinträgen in Relay.",
@@ -191,10 +331,20 @@ s1:"geplante Einheiten gemacht. Bestes Bankdrücken im Monat: 100 kg für 5.",
 s2:"mehr bewegtes Gewicht pro Einheit als im Oktober.",
 s3:"Krafteinheiten gemacht, dazu vier Läufe mit je 8 km.",
 s_src:"Aus Trainingseinträgen von Kunden in Relay, November 2026. Ohne Namen.",
-sh:"Kundennachricht, anonymisiert. Braucht Einverständnis.",sh2:"Kundennachricht, anonymisiert. Braucht Einverständnis.",sh3:"Kundennachricht, anonymisiert. Braucht Einverständnis.",
+trust:"<span>Staatlich geprüfter Trainer</span><span>Über 100 Leute betreut</span><span>Wien · Miami · New York</span>",
+r_h:"In ihren Worten.",
+r_p:"Nachrichten, die mir Kunden geschickt haben. Namen gekürzt, Wortlaut wie auf voltr.at.",
+r1w:"Kundennachricht · 2026",
+r2w:"A. · im Coaching seit 2024",
+r3w:"S. · im Coaching seit 2025",
+r4w:"Kundennachricht · Fitnesstest",
+r5u:"Wochen",r5w:"Kundennachricht · nach 3 Monaten",
+r6:"Sechzehn Wochen. Kniebeuge und Zug unverändert, Laufen besser als davor. Drei Einheiten und zwei Läufe pro Woche.",r6w:"Fallstudie · ganz ansehen",
+r_src:"Echte Kundennachrichten, so wie auf voltr.at veröffentlicht, auf Englisch. Fallstudie mit Erlaubnis veröffentlicht.",
+v_cap:"Coaching vor Ort: Aymeric Echterhoff, Big-Wave-Surfer. Lissabon.",
 a_h:"Ich bin Lukas.",
-a_p1:"Ich coache seit rund acht Jahren und habe über 100 Leute betreut. Staatlich geprüfter Trainer, in Wien, Coaching online.",
-a_p2:"Die Leute, mit denen ich arbeite, brauchen nicht mehr Information. Sie brauchen jemanden, der entscheidet, wie ihr Training ausschaut, wenn die Woche nicht nach Plan läuft. Eine Reise, ein spätes Meeting, zwei schlechte Nächte. Diese Entscheidung ist mein Job.",
+a_p1:"Ich coache Performance. Für Leute, die im Beruf auf höchstem Niveau arbeiten und trainieren, als wär es egal. Oft jemand, der früher Sportler war und heute weit weg ist von dem, was er mit 25 konnte.",
+a_p2:"Genau das hat mich dazu gebracht, Gründer und Unternehmer in Miami, New York und darüber hinaus zu trainieren. Rund acht Jahre, über 100 Leute betreut. Staatlich geprüfter Trainer, in Wien, online und vor Ort.",
 w_h:"Warum das trotz voller Woche funktioniert.",
 w1h:"Die Entscheidung ist gefallen, bevor du landest.",w1p:"Du stehst nicht im Gym und überlegst. Du machst die Notiz auf und fängst an.",
 w2h:"Zwanzig Minuten, jeder Satz hat einen Zweck.",w2p:"Zwei Blöcke und ein Finish. Kein endloses Aufwärmen, keine Füllübungen.",
@@ -210,7 +360,7 @@ t_c:"Finish. 4 Minuten",t_c1:"Laufband oder Rad: 30 Sekunden zügig, 30 Sekunden
 t_d:"Wie schwer",t_d1:"Die letzten zwei Wiederholungen jedes Satzes sollen schwer sein. Nur Körpergewicht da? Langsamer runter, unten kurz Pause.",
 t_q:"Soll ich mir deine Woche anschauen?",
 t_qp:"In einem 30-Minuten-Gespräch schau ich mir an, wie dein Training und dein Kalender zusammenpassen. Wenn Coaching für dich Sinn macht, sag ich's dir. Wenn nicht, sag ich dir das auch.",
-t_btn:"Gespräch buchen",t_back:"Zurück zur Seite (nur Vorschau)",imp:"Impressum",priv:"Datenschutz",ph:"Deine E-Mail"
+t_btn:"Gespräch buchen",imp:"Impressum",priv:"Datenschutz",ph:"Deine E-Mail"
 };
 const EN={};
 const els=[...document.querySelectorAll('[data-k]')];
