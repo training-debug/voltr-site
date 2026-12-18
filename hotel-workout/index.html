@@ -171,6 +171,11 @@ body.done #thanks{display:block}
 .aex b{font-weight:600;color:#8a8a8a;font-size:11px;padding-top:1px}.aex em{font-style:normal;color:#555;font-size:12px}
 .atab{margin-top:auto;display:flex;justify-content:space-around;border-top:1px solid #eee;padding:12px 6px 22px;color:#aaa;font-size:15px;background:#FBFBFA}
 .atab .on{color:#111}
+.ascr{position:relative}
+.lk .aex:not(:first-of-type) span,.lk .aex:not(:first-of-type) em,.lk.ablk.c2 .aex span,.lk.ablk.c2 .aex em,.lk.ablk.c3 .aex span,.lk.ablk.c3 .aex em,.lk.ablk.c2 .aex:first-of-type span{filter:blur(5px);user-select:none}
+.lock{position:absolute;left:16px;right:16px;top:372px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;z-index:3}
+.lock a{background:#111;color:#fff;font:600 12px Inter,Helvetica,Arial,sans-serif;letter-spacing:.02em;padding:10px 16px;border-radius:22px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+
 .feat{margin-top:48px;padding:44px 0 40px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .feat p{margin:0 0 18px;font-size:clamp(28px,3.4vw,44px);line-height:1.22;color:var(--head);max-width:30ch}
 #proof .revs{margin-top:0;border-top:0}
@@ -254,10 +259,10 @@ body.done #thanks{display:block}
    <div class="ahd"><span data-k="m_mo">Dec 2026</span><span class="ab">VOLTR</span></div>
    <div class="awk"><span>M<b>14</b></span><span>T<b>15</b></span><span>W<b>16</b></span><span>T<b>17</b></span><span class="on">F<b>18</b></span><span>S<b>19</b></span><span>S<b>20</b></span></div>
    <div class="atl"><div class="att" data-k="m_t">Hotel workout</div><div class="ast" data-k="m_s">20 min · dumbbells, bench, treadmill</div></div>
-   <div class="ablk c1"><div class="abh" data-k="m_a">Block A · 3 rounds</div><div class="aex"><b>A1</b><span data-k="m_a1">Goblet squat</span><em>10</em></div><div class="aex"><b>A2</b><span data-k="m_a2">Push-ups</span><em>10</em></div><div class="aex"><b>A3</b><span data-k="m_a3">One-arm DB row</span><em data-k="m_a3r">10 / side</em></div></div>
-   <div class="ablk c2"><div class="abh" data-k="m_b">Block B · 3 rounds</div><div class="aex"><b>B1</b><span data-k="m_b1">Reverse lunge</span><em data-k="m_b1r">8 / side</em></div><div class="aex"><b>B2</b><span data-k="m_b2">DB Romanian deadlift</span><em>12</em></div><div class="aex"><b>B3</b><span data-k="m_b3">Plank</span><em>30 s</em></div></div>
-   <div class="ablk c3"><div class="abh" data-k="m_c">Finish · 4 min</div><div class="aex"><b>C1</b><span data-k="m_c1">Treadmill or bike</span><em>30/30</em></div></div>
-   <div class="atab"><span class="on">&#8962;</span><span>&#9636;</span><span>&#9993;</span><span>&#9650;</span><span>&#9679;</span></div>
+   <div class="ablk c1 lk"><div class="abh" data-k="m_a">Block A · 3 rounds</div><div class="aex"><b>A1</b><span data-k="m_a1">Goblet squat</span><em>10</em></div><div class="aex"><b>A2</b><span data-k="m_a2">Push-ups</span><em>10</em></div><div class="aex"><b>A3</b><span data-k="m_a3">One-arm DB row</span><em data-k="m_a3r">10 / side</em></div></div>
+   <div class="ablk c2 lk"><div class="abh" data-k="m_b">Block B · 3 rounds</div><div class="aex"><b>B1</b><span data-k="m_b1">Reverse lunge</span><em data-k="m_b1r">8 / side</em></div><div class="aex"><b>B2</b><span data-k="m_b2">DB Romanian deadlift</span><em>12</em></div><div class="aex"><b>B3</b><span data-k="m_b3">Plank</span><em>30 s</em></div></div>
+   <div class="ablk c3 lk"><div class="abh" data-k="m_c">Finish · 4 min</div><div class="aex"><b>C1</b><span data-k="m_c1">Treadmill or bike</span><em>30/30</em></div></div>
+   <div class="lock"><a href="#get" data-k="m_lock">Unlock the full session</a></div><div class="atab"><span class="on">&#8962;</span><span>&#9636;</span><span>&#9993;</span><span>&#9650;</span><span>&#9679;</span></div>
   </div></div>
   <p class="pcap" data-k="m_cap">Opens on your phone. Laid out the way my clients see their sessions.</p>
  </div>
@@ -373,7 +378,7 @@ v3k:"Wie schwer",v3:"Eine Regel für jeden Satz, damit er wirklich zählt.",
 v4k:"Kostenlos",v4:"Du behältst es. Für jede Reise.",
 m_mo:"Dez 2026",m_t:"Hotel-Workout",m_s:"20 Min · Kurzhanteln, Bank, Laufband",m_a:"Block A · 3 Runden",m_a1:"Goblet Squat",m_a2:"Liegestütz",m_a3:"Rudern einarmig",m_a3r:"10 / Seite",
 m_b:"Block B · 3 Runden",m_b1:"Ausfallschritt rückwärts",m_b1r:"8 / Seite",m_b2:"Rumänisches Kreuzheben",m_b3:"Unterarmstütz",m_c:"Finish · 4 Min",m_c1:"Laufband oder Rad",
-m_cap:"Öffnet sich am Handy. So aufgebaut, wie meine Kunden ihre Einheiten sehen.",
+m_lock:"Ganze Einheit freischalten",m_cap:"Öffnet sich am Handy. So aufgebaut, wie meine Kunden ihre Einheiten sehen.",
 r_e:"Kunden",r_h:"Was Kunden sagen.",
 r1w:"Kundennachricht · 2026",r2w:"A. · im Coaching seit 2024",r3w:"S. · im Coaching seit 2025",r4w:"Kundennachricht · Fitnesstest",r5u:"Wochen",r5w:"Kundennachricht · nach 3 Monaten",
 r6:"Sechzehn Wochen. Kniebeuge und Zug unverändert, Laufen besser als davor. Drei Einheiten und zwei Läufe pro Woche.",r6w:"Fallstudie · ganz ansehen",
