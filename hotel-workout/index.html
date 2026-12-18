@@ -426,6 +426,10 @@ function set(l){
  document.querySelectorAll('form.sub').forEach(f=>f.action='https://app.kit.com/forms/'+KIT[l]+'/subscriptions');
 }
 btn.addEventListener('click',()=>set(lang==='en'?'de':'en'));
+document.querySelectorAll('a[href="#get"]').forEach(a=>a.addEventListener('click',ev=>{
+ const i=document.querySelector('#get input[type=email]');if(!i)return;
+ ev.preventDefault();i.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>i.focus({preventScroll:true}),450);
+}));
 document.querySelectorAll('form.sub').forEach(f=>f.addEventListener('submit',ev=>{
  ev.preventDefault();
  const done=()=>{document.body.classList.add('done');window.scrollTo(0,0)};
