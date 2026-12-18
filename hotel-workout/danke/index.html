@@ -140,6 +140,44 @@ body.done #thanks{display:block}
 .card li{margin:4px 0}
 .call{margin-top:80px;padding-top:44px;border-top:1px solid var(--line)}
 .call p{font-size:21px}
+.fq{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.fq p{font-size:18px;line-height:1.4;color:var(--head);margin:0 0 8px}
+.fq .who,.feat .who{font:400 11.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.intro-p{margin-top:20px;font-size:22px}
+.vstack{margin-top:40px;border-top:1px solid var(--line)}
+.vstack>div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
+.vk{font:500 13px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--head)}
+.vstack p{margin:0;font-size:20px}
+.iph{position:relative;width:310px;max-width:100%;margin:0 auto;border-radius:52px;padding:10px;background:linear-gradient(145deg,#2b2b2b,#0c0c0c);box-shadow:0 0 0 2px #3a3a3a,0 40px 80px rgba(13,12,11,.3)}
+.isl{position:absolute;top:22px;left:50%;transform:translateX(-50%);width:96px;height:28px;border-radius:20px;background:#000;z-index:2}
+.ascr{border-radius:43px;background:#FBFBFA;overflow:hidden;font:400 13px/1.4 Inter,Helvetica,Arial,sans-serif;color:#111;padding:16px 16px 0;min-height:600px;display:flex;flex-direction:column}
+.asb{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:13px;padding:0 12px;height:26px}
+.sig{display:flex;gap:2px;align-items:flex-end}.sig i{display:block;width:3px;background:#111;border-radius:1px}.sig i:nth-child(1){height:5px}.sig i:nth-child(2){height:7px}.sig i:nth-child(3){height:9px}.sig b{display:block;width:20px;height:10px;border:1.5px solid #111;border-radius:3px;margin-left:5px;box-shadow:inset 13px 0 0 #111}
+.ahd{display:flex;justify-content:space-between;align-items:center;margin:18px 4px 12px;font-weight:600;font-size:14px}
+.ab{font:600 10px Montserrat,sans-serif;letter-spacing:3px}
+.awk{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:10px;color:#8a8a8a;margin-bottom:14px}
+.awk span{display:flex;flex-direction:column;align-items:center;gap:4px}.awk b{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;font-size:12px;color:#111;font-weight:500}
+.awk .on b{background:#111;color:#fff}
+.atl{background:#fff;border:1px solid #ececec;border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.att{font-weight:600;font-size:14px}.ast{font-size:11px;color:#8a8a8a;margin-top:2px}
+.ablk{background:#fff;border:1px solid #ececec;border-radius:14px;padding:10px 12px 8px;margin-bottom:8px;border-left:3px solid #5BB8A6}
+.ablk.c2{border-left-color:#6E8FD8}.ablk.c3{border-left-color:#E0B34A}
+.abh{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#8a8a8a;margin-bottom:4px;font-weight:500}
+.aex{display:grid;grid-template-columns:22px 1fr auto;gap:6px;padding:3px 0;font-size:12.5px}
+.aex b{font-weight:600;color:#8a8a8a;font-size:11px;padding-top:1px}.aex em{font-style:normal;color:#555;font-size:12px}
+.atab{margin-top:auto;display:flex;justify-content:space-around;border-top:1px solid #eee;padding:12px 6px 22px;color:#aaa;font-size:15px;background:#FBFBFA}
+.atab .on{color:#111}
+.feat{margin-top:48px;padding:44px 0 40px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feat p{margin:0 0 18px;font-size:clamp(28px,3.4vw,44px);line-height:1.22;color:var(--head);max-width:30ch}
+#proof .revs{margin-top:0;border-top:0}
+.creds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:28px 0 30px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.creds>div{padding:18px 16px 16px 0}.creds>div+div{padding-left:16px;border-left:1px solid var(--line)}
+.creds b{display:block;font:300 40px/1 var(--sans);color:var(--head)}
+.creds span{display:block;margin-top:8px;font:400 11.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.swipe{display:none;font:400 11.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin:18px 0 0}
+.faq{margin-top:48px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}
+.faq>div{padding:28px 0;border-bottom:1px solid var(--line)}
+.faq h3{margin-bottom:10px}.faq p{margin:0;font-size:20px}
 @media(max-width:900px){
  nav .links{display:none}
  nav .in{padding:12px 20px}
@@ -154,6 +192,14 @@ body.done #thanks{display:block}
  .rev,.rev:nth-child(3n+2),.rev:nth-child(3n){padding:30px 0;border-left:0}
  .blocks>div,.why>div{grid-template-columns:72px minmax(0,1fr);gap:16px}
  .min{font-size:34px}
+ .vstack>div{grid-template-columns:minmax(0,1fr);gap:6px}
+ .faq{grid-template-columns:minmax(0,1fr)}
+ .swipe{display:block}
+ .creds b{font-size:30px}
+ .feat p{font-size:28px}
+ #proof .revs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:0;margin:0 -20px;padding:0 20px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+ #proof .revs::-webkit-scrollbar{display:none}
+ #proof .rev,#proof .rev:nth-child(3n+2),#proof .rev:nth-child(3n){flex:0 0 82%;scroll-snap-align:start;padding:26px 22px 26px 0;margin-right:22px;border-bottom:0;border-right:1px solid var(--line)}
  section{padding:84px 0}
  .card{padding:26px}
  .fcard{padding:30px 22px 22px}
@@ -163,7 +209,7 @@ body.done #thanks{display:block}
 </style>
 </head>
 <body class="done" data-lang="de">
-<nav><div class="in"><a class="mark" href="/">VOLTR</a><div class="links"><a href="#workout" data-k="n1">The workout</a><a href="#proof" data-k="n2">Results</a><a href="#about" data-k="n3">About</a></div><div class="right"><button class="lang" id="lang" type="button">Deutsch</button><a class="navcta" href="#get" data-k="n4">Get the workout &rarr;</a></div></div></nav>
+<nav><div class="in"><a class="mark" href="/">VOLTR</a><div class="links"><a href="#workout" data-k="n1">The workout</a><a href="#proof" data-k="n2">Clients</a><a href="#about" data-k="n3">About</a></div><div class="right"><button class="lang" id="lang" type="button">Deutsch</button><a class="navcta" href="#get" data-k="n4">Get the workout &rarr;</a></div></div></nav>
 
 <div id="page">
 <header class="hero" id="get">
@@ -172,90 +218,89 @@ body.done #thanks{display:block}
   <div class="txt">
   <span class="eye" data-k="eye">Free · The 20-minute hotel workout</span>
   <h1 data-k="h1">Business trips shouldn't cost you your progress.</h1>
-  <p class="lead" data-k="lead">A fixed 20-minute hotel gym session. You walk in knowing exactly what to do.</p>
+  <p class="lead" data-k="lead">One fixed session for any hotel gym. You walk in knowing exactly what to do.</p>
   <div class="trust" data-k="trust"><span>State-certified trainer</span><span>100+ people coached</span><span>Vienna · Miami · New York</span></div>
   </div>
   <div class="fcard">
    <span class="eye" data-k="fc_e">Free by email</span>
    <h3 data-k="fc_h">Get the workout</h3>
-   <p data-k="fc_p">Saved once, used on every trip. It lands in your inbox in a minute.</p>
-  <form class="sub" method="post" action="https://app.kit.com/forms/10338099/subscriptions"><input type="email" name="email_address" required placeholder="Your email" aria-label="Email" data-ph="ph"><button class="go" type="submit" data-k="btn">Send me the workout</button></form>
-  <p class="small" data-k="micro">Free. You get the workout right away, then a few short emails from me. Unsubscribe anytime. <a href="/privacy.html">Privacy</a>.</p>
+   <form class="sub" method="post" action="https://app.kit.com/forms/10338099/subscriptions"><input type="email" name="email_address" required placeholder="Your email" aria-label="Email" data-ph="ph"><button class="go" type="submit" data-k="btn">Send me the workout</button></form>
+   <p class="small" data-k="micro">You see it right away and get it by email. Then a few short emails from me. Unsubscribe anytime. <a href="/privacy.html">Privacy</a>.</p>
+   <div class="fq"><p data-k="fq">&ldquo;For the first time my training has a clear structure. No more guessing.&rdquo;</p><span class="who" data-k="fqw">A. · Client since 2024</span></div>
   </div>
  </div>
 </header>
 
 <section id="workout" class="lt"><div class="wrap wk">
  <div>
- <span class="eye" data-k="g_e">The workout</span>
- <h2 data-k="g_h">One session. Saved once. Twenty minutes.</h2>
- <p style="margin-top:18px" data-k="g_p">Most people waste the hotel gym by improvising. Fifteen minutes of looking around, a bit of everything, nothing they could repeat next trip. This is a fixed routine you save on your phone and run the same way every time.</p>
- <div class="blocks">
-  <div><div class="min">8<small>min</small></div><p data-k="b1"><strong style="color:var(--head)">Block A.</strong> Legs, push, pull. Three rounds.</p></div>
-  <div><div class="min">8<small>min</small></div><p data-k="b2"><strong style="color:var(--head)">Block B.</strong> Hinge, single leg, core. Three rounds.</p></div>
-  <div><div class="min">4<small>min</small></div><p data-k="b3"><strong style="color:var(--head)">Finish.</strong> Treadmill or bike. 30 seconds hard, 30 easy.</p></div>
- </div>
- <div class="extras"><span data-k="x1">How heavy to go</span><span data-k="x2">What to do when there are no weights</span><span data-k="x3">Works in any hotel gym</span></div>
+  <span class="eye" data-k="g_e">What you get</span>
+  <h2 data-k="g_h">The whole session on your phone.</h2>
+  <p class="intro-p" data-k="g_p">It comes by email. Save it once, open it in the gym, follow it top to bottom.</p>
+  <div class="vstack">
+   <div><span class="vk" data-k="v1k">20 minutes</span><p data-k="v1">Two blocks and a finisher. Every set has a job.</p></div>
+   <div><span class="vk" data-k="v2k">Any hotel gym</span><p data-k="v2">Dumbbells, a bench, a treadmill. Or only bodyweight.</p></div>
+   <div><span class="vk" data-k="v3k">How heavy</span><p data-k="v3">One rule for every set, so it actually counts.</p></div>
+   <div><span class="vk" data-k="v4k">Free</span><p data-k="v4">You keep it. Use it on every trip.</p></div>
+  </div>
  </div>
  <div>
-  <div class="phone" aria-hidden="true"><div class="scr">
-   <div class="bar"><span>07:12</span><span data-k="m_n">Notes</span></div>
-   <div class="tt" data-k="m_t">Hotel workout</div><div class="st" data-k="m_s">20 min · dumbbells, bench, treadmill</div>
-   <h4 data-k="m_a">Block A · 3 rounds</h4><ol><li data-k="m_a1">Goblet squat × 10</li><li data-k="m_a2">Push-ups × 10</li><li data-k="m_a3">One-arm row × 10 / side</li></ol>
-   <h4 data-k="m_b">Block B · 3 rounds</h4><ol><li data-k="m_b1">Reverse lunge × 8 / side</li><li data-k="m_b2">DB Romanian deadlift × 12</li><li data-k="m_b3">Plank 30 s</li></ol>
-   <h4 data-k="m_c">Finish · 4 min</h4><ol><li data-k="m_c1">30 s hard / 30 s easy</li></ol>
-   <div class="ft" data-k="m_f">Last two reps of each set: hard.</div>
+  <div class="iph" aria-hidden="true"><div class="isl"></div><div class="ascr">
+   <div class="asb"><span>07:12</span><span class="sig"><i></i><i></i><i></i><b></b></span></div>
+   <div class="ahd"><span data-k="m_mo">Dec 2026</span><span class="ab">VOLTR</span></div>
+   <div class="awk"><span>M<b>14</b></span><span>T<b>15</b></span><span>W<b>16</b></span><span>T<b>17</b></span><span class="on">F<b>18</b></span><span>S<b>19</b></span><span>S<b>20</b></span></div>
+   <div class="atl"><div class="att" data-k="m_t">Hotel workout</div><div class="ast" data-k="m_s">20 min · dumbbells, bench, treadmill</div></div>
+   <div class="ablk c1"><div class="abh" data-k="m_a">Block A · 3 rounds</div><div class="aex"><b>A1</b><span data-k="m_a1">Goblet squat</span><em>10</em></div><div class="aex"><b>A2</b><span data-k="m_a2">Push-ups</span><em>10</em></div><div class="aex"><b>A3</b><span data-k="m_a3">One-arm DB row</span><em data-k="m_a3r">10 / side</em></div></div>
+   <div class="ablk c2"><div class="abh" data-k="m_b">Block B · 3 rounds</div><div class="aex"><b>B1</b><span data-k="m_b1">Reverse lunge</span><em data-k="m_b1r">8 / side</em></div><div class="aex"><b>B2</b><span data-k="m_b2">DB Romanian deadlift</span><em>12</em></div><div class="aex"><b>B3</b><span data-k="m_b3">Plank</span><em>30 s</em></div></div>
+   <div class="ablk c3"><div class="abh" data-k="m_c">Finish · 4 min</div><div class="aex"><b>C1</b><span data-k="m_c1">Treadmill or bike</span><em>30/30</em></div></div>
+   <div class="atab"><span class="on">&#8962;</span><span>&#9636;</span><span>&#9993;</span><span>&#9650;</span><span>&#9679;</span></div>
   </div></div>
-  <p class="pcap" data-k="m_cap">This is what lands in your inbox.</p>
+  <p class="pcap" data-k="m_cap">Arrives by email. Laid out the way my clients see their sessions.</p>
  </div>
 </div></section>
 
 <section id="proof"><div class="wrap">
- <span class="eye" data-k="p_e">Results</span>
- <h2 data-k="p_h">This is what November looked like.</h2>
- <p style="margin-top:18px" data-k="p_p">Three clients, numbers straight from their training logs in Relay.</p>
- <div class="stats">
-  <div class="stat"><b>13/13</b><p data-k="s1">planned sessions done. Best bench press of the month: 100 kg for 5.</p></div>
-  <div class="stat"><b>+18%</b><p data-k="s2">more weight moved per session than in October.</p></div>
-  <div class="stat"><b>11/12</b><p data-k="s3">strength sessions done, plus four 8 km runs.</p></div>
- </div>
- <p class="small" data-k="s_src">From client training logs in Relay, November 2026. Shared without names.</p>
- <figure class="vid"><video autoplay muted loop playsinline preload="metadata" poster="/hotel-workout/img/aymeric-loop.jpg"><source src="/hotel-workout/img/aymeric-loop.mp4" type="video/mp4"></video><figcaption data-k="v_cap">Coaching in person: Aymeric Echterhoff, big-wave surfer. Lisbon.</figcaption></figure>
-</div></section>
-
-<section class="lt lt2"><div class="wrap">
- <span class="eye" data-k="r_e">In writing</span>
- <h2 data-k="r_h">In their words.</h2>
- <p style="margin-top:18px" data-k="r_p">Messages clients sent me. Names shortened.</p>
+ <span class="eye" data-k="r_e">Clients</span>
+ <h2 data-k="r_h">What clients say.</h2>
+ <div class="feat"><p data-k="r1">&ldquo;Had a moment on my break where it really hit me that I'm actually strong. Only now am I noticing how much muscle I have.&rdquo;</p><span class="who" data-k="r1w">Client · 2026</span></div>
  <div class="revs">
-  <div class="rev"><p data-k="r1">&ldquo;Had a moment on my break where it really hit me that I'm actually strong. Only now am I noticing how much muscle I have.&rdquo;</p><span class="who" data-k="r1w">Client · 2026</span></div>
-  <div class="rev"><p data-k="r2">&ldquo;For the first time my training has a clear structure. No more guessing. I know what I'm doing and why.&rdquo;</p><span class="who" data-k="r2w">A. · Client since 2024</span></div>
   <div class="rev"><p data-k="r3">&ldquo;Three times a week, sixty minutes. It fits my life. Before, every plan wanted five or six sessions.&rdquo;</p><span class="who" data-k="r3w">S. · Client since 2025</span></div>
   <div class="rev"><div><div class="big">90&times;10<small>kg</small></div><p data-k="r4">&ldquo;Just did my fitness test and everything felt easy.&rdquo;</p></div><span class="who" data-k="r4w">Client · fitness test</span></div>
   <div class="rev"><div><div class="big">12<small data-k="r5u">weeks</small></div><p data-k="r5">&ldquo;Beginning to pay off. I'm happy that some results are starting to show.&rdquo;</p></div><span class="who" data-k="r5w">Client · after 3 months</span></div>
+  <div class="rev"><p data-k="r2">&ldquo;For the first time my training has a clear structure. No more guessing. I know what I'm doing and why.&rdquo;</p><span class="who" data-k="r2w">A. · Client since 2024</span></div>
   <div class="rev case"><div><div class="big">&minus;7<small>kg</small></div><p data-k="r6">Sixteen weeks. Squat and pull unchanged, running better than before. Three sessions and two runs a week.</p></div><a class="who" href="/#case" data-k="r6w">Case study · see it in full</a></div>
+  <div class="rev"><div><div class="big">13/13</div><p data-k="s1">planned sessions done in November. Best bench press of the month: 100 kg for 5.</p></div><span class="who" data-k="s1w">Client · Relay training log</span></div>
  </div>
- <p class="small" style="margin-top:16px" data-k="r_src">Real client messages, also published on voltr.at. Translated from German where needed. Case study published with permission.</p>
+ <p class="swipe" data-k="sw">Swipe for more &rarr;</p>
+ <p class="small" style="margin-top:16px" data-k="r_src">Real client messages, also published on voltr.at. Translated from German where needed. Numbers from client training logs in Relay, shared without names.</p>
 </div></section>
 
-<section class="about" id="about"><div class="wrap two">
- <div class="pic"><img src="/hotel-workout/img/about.jpg" alt="Lukas Plassnig" data-alt="a2"></div>
+<section class="lt lt2" id="about"><div class="wrap two">
+ <div class="pic apic"><img src="/hotel-workout/img/about.jpg" alt="Lukas Plassnig" data-alt="a2"></div>
  <div>
- <span class="eye" data-k="a_e">About</span>
-  <h2 data-k="a_h">I'm Lukas.</h2>
-  <p style="margin-top:22px" data-k="a_p1">I coach performance. For people who run at the highest level in their work and train like it doesn't matter. Often someone who used to be an athlete and is now far from what he could do at 25.</p>
-  <p data-k="a_p2">That's what brought me to coaching founders and entrepreneurs in Miami, New York and beyond. About eight years, more than 100 people coached. State-certified trainer, based in Vienna, online and in person.</p>
-  <p class="aq" data-k="q">You're not doing too little on the road. You're doing the wrong things. The effort stays. The choices change.</p>
+  <span class="eye" data-k="a_e">Your coach</span>
+  <h2 data-k="a_h">Lukas Plassnig.</h2>
+  <div class="creds"><div><b>8</b><span data-k="c1">years coaching</span></div><div><b>100+</b><span data-k="c2">people coached</span></div><div><b>1:1</b><span data-k="c3">online and in person</span></div></div>
+  <p data-k="a_p1">I coach performance. For people who perform at the highest level in their work and train like it doesn't matter. Often a former athlete who is now far from what he could do at 25.</p>
+  <p data-k="a_p2">That's what brought me to coaching founders and entrepreneurs in Miami, New York and Vienna. State-certified trainer, based in Vienna.</p>
+  <p data-k="a_p3">The goal isn't one good summer. It's being strong, fit and capable in twenty years, with a body that keeps up with your work. That takes training that fits a full calendar.</p>
+  <p class="aq" data-k="q">You're not doing too little on the road. You're doing the wrong things.</p>
  </div>
+</div></section>
+
+<section><div class="wrap">
+ <span class="eye" data-k="p_e">In person</span>
+ <h2 data-k="p_h">Coaching, not a PDF.</h2>
+ <figure class="vid"><video autoplay muted loop playsinline preload="metadata" poster="/hotel-workout/img/aymeric-loop.jpg"><source src="/hotel-workout/img/aymeric-loop.mp4" type="video/mp4"></video><figcaption data-k="v_cap">Coaching in person: Aymeric Echterhoff, big-wave surfer. Lisbon.</figcaption></figure>
 </div></section>
 
 <section class="lt"><div class="wrap">
- <span class="eye" data-k="w_e">The approach</span>
- <h2 data-k="w_h">Why it works with a full calendar.</h2>
- <div class="why">
-  <div><span class="num">01</span><h3 data-k="w1h">The decision is made before you land.</h3><p data-k="w1p">You don't stand in the gym working out what to do. You open the note and start.</p></div>
-  <div><span class="num">02</span><h3 data-k="w2h">Twenty minutes, every set has a job.</h3><p data-k="w2p">Two blocks and a finisher. No warm-up circus, no filler exercises.</p></div>
-  <div><span class="num">03</span><h3 data-k="w3h">It fits whatever the gym has.</h3><p data-k="w3p">Dumbbells or just bodyweight. The routine stays the same, only the load changes.</p></div>
+ <span class="eye" data-k="f_qe">Questions</span>
+ <h2 data-k="f_qh">Before you sign up.</h2>
+ <div class="faq">
+  <div><h3 data-k="q1">I only have bodyweight.</h3><p data-k="a1">Go down slower and pause at the bottom. The routine stays the same.</p></div>
+  <div><h3 data-k="q2">I haven't trained much lately.</h3><p data-k="a2">Start with lighter weights. The structure does the work, not the intensity.</p></div>
+  <div><h3 data-k="q3">What happens after I sign up?</h3><p data-k="a3">You see the workout right away and get it by email. Then a few short emails from me. Unsubscribe anytime.</p></div>
+  <div><h3 data-k="q4">Will you try to sell me coaching?</h3><p data-k="a4">There's a link to a call if you want one. Nobody calls you.</p></div>
  </div>
 </div></section>
 
@@ -264,15 +309,14 @@ body.done #thanks{display:block}
  <div>
   <span class="eye" data-k="c_e">Free · by email</span>
   <h2 data-k="c_h">Save it before your next trip.</h2>
-  <p style="margin:18px 0 28px" data-k="c_p">Enter your email and the workout is in your inbox in a minute.</p>
-  <form class="sub" method="post" action="https://app.kit.com/forms/10338099/subscriptions"><input type="email" name="email_address" required placeholder="Your email" aria-label="Email" data-ph="ph"><button class="go" type="submit" data-k="btn">Send me the workout</button></form>
-  <p class="small" data-k="micro">Free. You get the workout right away, then a few short emails from me. Unsubscribe anytime. <a href="/privacy.html">Privacy</a>.</p>
+  <form class="sub" method="post" action="https://app.kit.com/forms/10338099/subscriptions" style="margin-top:28px"><input type="email" name="email_address" required placeholder="Your email" aria-label="Email" data-ph="ph"><button class="go" type="submit" data-k="btn">Send me the workout</button></form>
+  <p class="small" data-k="micro">You see it right away and get it by email. Then a few short emails from me. Unsubscribe anytime. <a href="/privacy.html">Privacy</a>.</p>
  </div>
  <div class="pic"><img src="/hotel-workout/img/cable.jpg" alt="Lukas on a cable machine" style="object-position:50% 15%" data-alt="a3"></div>
 </div>
 <div class="steps">
- <div><span class="num">01</span><h3 data-k="h1t">Enter your email</h3><p data-k="h1p">The workout lands in your inbox within a minute.</p></div>
- <div><span class="num">02</span><h3 data-k="h2t">Save it on your phone</h3><p data-k="h2p">One note. You'll never look for it again.</p></div>
+ <div><span class="num">01</span><h3 data-k="h1t">Enter your email</h3><p data-k="h1p">The workout shows up right away and in your inbox.</p></div>
+ <div><span class="num">02</span><h3 data-k="h2t">Save it on your phone</h3><p data-k="h2p">Once. You won't have to look for it again.</p></div>
  <div><span class="num">03</span><h3 data-k="h3t">Open it and start</h3><p data-k="h3p">Next hotel gym, same routine. No thinking on the floor.</p></div>
 </div>
 </div></section>
@@ -301,7 +345,7 @@ body.done #thanks{display:block}
 
 <div class="fcols">
  <div><a class="mark" href="/" style="display:inline">VOLTR</a><p style="margin-top:16px;font-size:14px;color:var(--mute)" data-k="f_b">1:1 performance coaching by Lukas Plassnig. Vienna, online and in person.</p></div>
- <div><h5 data-k="f_e">Explore</h5><a href="#workout" data-k="n1">The workout</a><a href="#proof" data-k="n2">Results</a><a href="#about" data-k="n3">About</a><a href="/">voltr.at</a></div>
+ <div><h5 data-k="f_e">Explore</h5><a href="#workout" data-k="n1">The workout</a><a href="#proof" data-k="n2">Clients</a><a href="#about" data-k="n3">About</a><a href="/">voltr.at</a></div>
  <div><h5 data-k="f_c">Connect</h5><a href="https://www.instagram.com/lukasplassnig/">Instagram</a><a href="/impressum.html" data-k="imp">Legal notice</a><a href="/privacy.html" data-k="priv">Privacy</a></div>
 </div>
 <footer><span>&copy; 2026 Lukas Plassnig e.U. · Vienna</span><a href="#get" style="color:var(--head)" data-k="f_cta">Get the workout &rarr;</a></footer>
@@ -310,48 +354,41 @@ body.done #thanks{display:block}
 {
 const DE={
 h1:"Dienstreisen sollten dich nicht deinen Fortschritt kosten.",
-lead:"Ein fixes 20-Minuten-Workout fürs Hotel-Gym. Du gehst rein und weißt genau, was du machst.",
-btn:"Workout schicken",
-micro:"Kostenlos. Du bekommst das Workout sofort, danach ein paar kurze Mails von mir. Abmelden jederzeit. <a href=\"/privacy.html\">Datenschutz</a>.",
-g_h:"Eine Einheit. Einmal speichern. Zwanzig Minuten.",
-g_p:"Die meisten verschenken das Hotel-Gym, weil sie improvisieren. Eine Viertelstunde umschauen, von allem ein bisschen, nichts, was man bei der nächsten Reise wiederholen kann. Das hier ist ein fixer Ablauf. Einmal am Handy speichern, jedes Mal gleich machen.",
-b1:'<strong style="color:var(--head)">Block A.</strong> Beine, Drücken, Ziehen. Drei Runden.',
-b2:'<strong style="color:var(--head)">Block B.</strong> Hüfte, einbeinig, Rumpf. Drei Runden.',
-b3:'<strong style="color:var(--head)">Finish.</strong> Laufband oder Rad. 30 Sekunden zügig, 30 locker.',
-fc_e:"Kostenlos per E-Mail",fc_h:"Workout holen",fc_p:"Einmal speichern, auf jeder Reise nutzen. In einer Minute in deinem Postfach.",n1:"Das Workout",n2:"Ergebnisse",n3:"Über mich",n4:"Workout holen &rarr;",
-eye:"Kostenlos · Das 20-Minuten-Hotel-Workout",g_e:"Das Workout",p_e:"Ergebnisse",r_e:"Schriftlich",a_e:"Über mich",w_e:"Der Ansatz",c_e:"Kostenlos · per E-Mail",
-m_n:"Notizen",m_t:"Hotel-Workout",m_s:"20 Min · Kurzhanteln, Bank, Laufband",m_a:"Block A · 3 Runden",m_a1:"Goblet Squat × 10",m_a2:"Liegestütz × 10",m_a3:"Rudern einarmig × 10 / Seite",
-m_b:"Block B · 3 Runden",m_b1:"Ausfallschritt rückwärts × 8 / Seite",m_b2:"Rumänisches Kreuzheben × 12",m_b3:"Unterarmstütz 30 s",m_c:"Finish · 4 Min",m_c1:"30 s zügig / 30 s locker",m_f:"Letzte zwei Wiederholungen jedes Satzes: schwer.",m_cap:"Genau das landet in deinem Postfach.",
-h1t:"E-Mail eintragen",h1p:"In einer Minute ist das Workout in deinem Postfach.",h2t:"Am Handy speichern",h2p:"Eine Notiz. Du suchst sie nie wieder.",h3t:"Aufmachen und anfangen",h3p:"Nächstes Hotel-Gym, gleicher Ablauf. Kein Überlegen vor Ort.",
-f_b:"1:1 Performance-Coaching von Lukas Plassnig. Wien, online und vor Ort.",f_e:"Entdecken",f_c:"Kontakt",f_cta:"Workout holen &rarr;",
-x1:"Wie schwer du gehst",x2:"Was du machst, wenn keine Gewichte da sind",x3:"Passt in jedes Hotel-Gym",
-p_h:"So hat der November ausgeschaut.",
-p_p:"Drei Kunden, die Zahlen direkt aus ihren Trainingseinträgen in Relay.",
-s1:"geplante Einheiten gemacht. Bestes Bankdrücken im Monat: 100 kg für 5.",
-s2:"mehr bewegtes Gewicht pro Einheit als im Oktober.",
-s3:"Krafteinheiten gemacht, dazu vier Läufe mit je 8 km.",
-s_src:"Aus Trainingseinträgen von Kunden in Relay, November 2026. Ohne Namen.",
+lead:"Eine fixe Einheit für jedes Hotel-Gym. Du gehst rein und weißt genau, was du machst.",
+eye:"Kostenlos · Das 20-Minuten-Hotel-Workout",
 trust:"<span>Staatlich geprüfter Trainer</span><span>Über 100 Leute betreut</span><span>Wien · Miami · New York</span>",
-r_h:"In ihren Worten.",
-r_p:"Nachrichten, die mir Kunden geschickt haben. Namen gekürzt, Wortlaut wie auf voltr.at.",
-r1w:"Kundennachricht · 2026",
-r2w:"A. · im Coaching seit 2024",
-r3w:"S. · im Coaching seit 2025",
-r4w:"Kundennachricht · Fitnesstest",
-r5u:"Wochen",r5w:"Kundennachricht · nach 3 Monaten",
+fc_e:"Kostenlos per E-Mail",fc_h:"Workout holen",btn:"Workout schicken",
+micro:"Du siehst es sofort und bekommst es per Mail. Danach ein paar kurze Mails von mir. Abmelden jederzeit. <a href=\"/privacy.html\">Datenschutz</a>.",
+fqw:"A. · im Coaching seit 2024",
+n1:"Das Workout",n2:"Kunden",n3:"Über mich",n4:"Workout holen &rarr;",
+g_e:"Was du bekommst",g_h:"Die ganze Einheit auf deinem Handy.",g_p:"Sie kommt per Mail. Einmal speichern, im Gym aufmachen, von oben nach unten durchziehen.",
+v1k:"20 Minuten",v1:"Zwei Blöcke und ein Finish. Jeder Satz hat einen Zweck.",
+v2k:"Jedes Hotel-Gym",v2:"Kurzhanteln, eine Bank, ein Laufband. Oder nur Körpergewicht.",
+v3k:"Wie schwer",v3:"Eine Regel für jeden Satz, damit er wirklich zählt.",
+v4k:"Kostenlos",v4:"Du behältst es. Für jede Reise.",
+m_mo:"Dez 2026",m_t:"Hotel-Workout",m_s:"20 Min · Kurzhanteln, Bank, Laufband",m_a:"Block A · 3 Runden",m_a1:"Goblet Squat",m_a2:"Liegestütz",m_a3:"Rudern einarmig",m_a3r:"10 / Seite",
+m_b:"Block B · 3 Runden",m_b1:"Ausfallschritt rückwärts",m_b1r:"8 / Seite",m_b2:"Rumänisches Kreuzheben",m_b3:"Unterarmstütz",m_c:"Finish · 4 Min",m_c1:"Laufband oder Rad",
+m_cap:"Kommt per Mail. So aufgebaut, wie meine Kunden ihre Einheiten sehen.",
+r_e:"Kunden",r_h:"Was Kunden sagen.",
+r1w:"Kundennachricht · 2026",r2w:"A. · im Coaching seit 2024",r3w:"S. · im Coaching seit 2025",r4w:"Kundennachricht · Fitnesstest",r5u:"Wochen",r5w:"Kundennachricht · nach 3 Monaten",
 r6:"Sechzehn Wochen. Kniebeuge und Zug unverändert, Laufen besser als davor. Drei Einheiten und zwei Läufe pro Woche.",r6w:"Fallstudie · ganz ansehen",
-r_src:"Echte Kundennachrichten, so wie auf voltr.at veröffentlicht, auf Englisch. Fallstudie mit Erlaubnis veröffentlicht.",
-v_cap:"Coaching vor Ort: Aymeric Echterhoff, Big-Wave-Surfer. Lissabon.",
-a_h:"Ich bin Lukas.",
+s1:"geplante Einheiten im November gemacht. Bestes Bankdrücken im Monat: 100 kg für 5.",s1w:"Kunde · Trainingslog in Relay",
+r_src:"Echte Kundennachrichten, so wie auf voltr.at veröffentlicht, auf Englisch. Zahlen aus Trainingslogs von Kunden in Relay, ohne Namen.",
+a_e:"Dein Coach",a_h:"Lukas Plassnig.",c1:"Jahre Coaching",c2:"Leute betreut",c3:"online und vor Ort",
 a_p1:"Ich coache Performance. Für Leute, die im Beruf auf höchstem Niveau arbeiten und trainieren, als wär es egal. Oft jemand, der früher Sportler war und heute weit weg ist von dem, was er mit 25 konnte.",
-a_p2:"Genau das hat mich dazu gebracht, Gründer und Unternehmer in Miami, New York und darüber hinaus zu trainieren. Rund acht Jahre, über 100 Leute betreut. Staatlich geprüfter Trainer, in Wien, online und vor Ort.",
-w_h:"Warum das trotz voller Woche funktioniert.",
-w1h:"Die Entscheidung ist gefallen, bevor du landest.",w1p:"Du stehst nicht im Gym und überlegst. Du machst die Notiz auf und fängst an.",
-w2h:"Zwanzig Minuten, jeder Satz hat einen Zweck.",w2p:"Zwei Blöcke und ein Finish. Kein endloses Aufwärmen, keine Füllübungen.",
-w3h:"Es passt zu dem, was das Gym hat.",w3p:"Kurzhanteln oder nur Körpergewicht. Der Ablauf bleibt gleich, nur das Gewicht ändert sich.",
-q:"Du machst unterwegs nicht zu wenig. Du machst das Falsche. Der Aufwand bleibt. Die Auswahl ändert sich.",
-c_h:"Speicher es dir vor der nächsten Reise.",
-c_p:"E-Mail eintragen, in einer Minute ist das Workout in deinem Postfach.",
+a_p2:"Genau das hat mich dazu gebracht, Gründer und Unternehmer in Miami, New York und Wien zu trainieren. Staatlich geprüfter Trainer, in Wien.",
+a_p3:"Das Ziel ist nicht ein guter Sommer. Sondern in zwanzig Jahren stark, fit und belastbar sein, mit einem Körper, der mit deiner Arbeit mithält. Dafür braucht es Training, das in einen vollen Kalender passt.",
+q:"Du machst unterwegs nicht zu wenig. Du machst das Falsche.",
+p_e:"Vor Ort",p_h:"Coaching, kein PDF.",v_cap:"Coaching vor Ort: Aymeric Echterhoff, Big-Wave-Surfer. Lissabon.",
+sw:"Wischen für mehr &rarr;",f_qe:"Fragen",f_qh:"Bevor du dich einträgst.",
+q1:"Ich hab nur mein Körpergewicht.",a1:"Langsamer runter und unten kurz Pause. Der Ablauf bleibt gleich.",
+q2:"Ich hab länger nicht trainiert.",a2:"Fang mit leichteren Gewichten an. Die Struktur macht die Arbeit, nicht die Intensität.",
+q3:"Was passiert nach dem Eintragen?",a3:"Du siehst das Workout sofort und bekommst es per Mail. Danach ein paar kurze Mails von mir. Abmelden jederzeit.",
+q4:"Willst du mir Coaching verkaufen?",a4:"Es gibt einen Link zu einem Gespräch, wenn du eins willst. Niemand ruft dich an.",
+c_e:"Kostenlos · per E-Mail",c_h:"Speicher es dir vor der nächsten Reise.",
+h1t:"E-Mail eintragen",h1p:"Das Workout erscheint sofort und kommt in dein Postfach.",h2t:"Am Handy speichern",h2p:"Einmal. Du musst es nie wieder suchen.",h3t:"Aufmachen und anfangen",h3p:"Nächstes Hotel-Gym, gleicher Ablauf. Kein Überlegen vor Ort.",
+f_e:"Entdecken",f_c:"Kontakt",f_cta:"Workout holen &rarr;",
+f_b:"1:1 Performance-Coaching von Lukas Plassnig. Wien, online und vor Ort.",
 t_h:"Schau in dein Postfach.",
 t_p:"Das Workout ist unterwegs. Hier hast du es auch gleich, damit du es dir sofort speichern kannst.",
 t_a:"Block A. 3 Runden, ca. 8 Minuten",t_a1:"Goblet Squat, 10 Wiederholungen",t_a2:"Liegestütz, 10 (zu leicht? 3 Sekunden runter)",t_a3:"Kurzhantel-Rudern einarmig, 10 pro Seite",
