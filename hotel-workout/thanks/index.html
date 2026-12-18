@@ -380,8 +380,14 @@ function set(l){
 }
 btn.addEventListener('click',()=>set(lang==='en'?'de':'en'));
 document.querySelectorAll('form.sub').forEach(f=>f.addEventListener('submit',ev=>{
- if(!PREVIEW)return;
- ev.preventDefault();document.body.classList.add('done');window.scrollTo(0,0);
+ ev.preventDefault();
+ const done=()=>{document.body.classList.add('done');window.scrollTo(0,0)};
+ if(PREVIEW)return done();
+ const b=f.querySelector('button');if(b)b.disabled=true;
+ fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}})
+  .then(r=>r.json())
+  .then(d=>{if(d&&d.status==='success')return done();if(d&&d.url){location.href=d.url;return}f.submit()})
+  .catch(()=>f.submit());
 }));
 
 set(new URLSearchParams(location.search).get('lang')==='de'?'de':(document.body.dataset.lang||'en'));
