@@ -437,7 +437,9 @@ document.querySelectorAll('form.sub').forEach(f=>f.addEventListener('submit',ev=
   .catch(()=>f.submit());
 }));
 
-set(new URLSearchParams(location.search).get('lang')==='de'?'de':(document.body.dataset.lang||'en'));
+const qp=new URLSearchParams(location.search).get('lang');
+const nav=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();
+set(qp==='de'||qp==='en'?qp:(document.body.dataset.lang||(nav.startsWith('de')?'de':'en')));
 }
 </script>
 </body>
